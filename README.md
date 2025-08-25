@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 SLiMS 9 Bulian
 ===============
 SENAYAN Library Management System (SLiMS) version 9 Codename Bulian
@@ -16,3 +17,6 @@ to learn more about GPL.
 - PHP GD enabled
 - PHP gettext enabled
 - PHP mbstring enabled
+=======
+# Code-Program-Perpustakaan-Masjid
+>>>>>>> 5bc8dd7d58001807648a0228615e4cc296e6bff7
